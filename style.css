@@ -32,7 +32,7 @@ white: #ffffff
     transition: color 0.3s ease;
 } */
 
-.navbarSupportedContent {
+.nav {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -45,13 +45,13 @@ white: #ffffff
     color: #40d6d0;
 }
 
-
-.navbarSupportedContent ul li a{
+/* 
+.nav ul li a{
     font-size: 30px;
     color: #40d6d0;
-}
+} */
 
-.navbarSupportedContent:hover {
+.nav:hover {
     color: #ff914d !important;
 }
 
