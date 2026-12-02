@@ -26,15 +26,13 @@ white: #ffffff
 header {
     background-color: #33383d;
     padding: 20px 40px;
-    /* border-bottom: 4px solid #40d6d0;
-    border-top: 4px solid #40d6d0; */
     color: white;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
 
-nav {
+.navbar-nav {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -43,77 +41,53 @@ nav {
     z-index: 1000;
 }
 
-nav h2 {
+
+.navbar-nav li a{
+    font-size: 30px;
     color: #40d6d0;
-    font-size: 26px;
+}
+
+.navbar-nav li a:hover {
+    color: #ff914d !important;
 }
 
 
-
-nav:hover {
-    color: #ff914d;
-}
 
 
 
 /*general */
 
-section {
+content {
     padding: 70px 25px;
     text-align: center;
 }
 
-section h2 {
+content h2 {
     font-size: 30px;
     color: #33383d;
     margin-bottom: 25px;
 }
 
-section h2::after {
-    content: "";
-    display: block;
-    width: 65px;
-    height: 4px;
-    background-color: #40d6d0;
-    margin: 12px auto;
-    border-radius: 5px;
-}
 
-section p {
-    max-width: 800px;
-    margin: 0 auto;
+content p {
+    font-size: 18px;
+    color: #33383d;
 }
 
 /* conternt box
 the period is for if I make more boxes*/
 
-.content-box {
-    background-color: white;
-    padding: 30px;
-    margin: 25px auto;
-    max-width: 650px;
-    border-radius: 10px;
-    border-left: 5px solid #40d6d0;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.content-box:hover {
-    transform: translateY(-5px);
-    border-left-color: #ff914d;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
-}
 
 
 /* author */
 
 #author {
     background-color: #33383d;
-    border-top: 4px solid #ff914d;
+    border-top: 4px solid #40d6d0;
 }
 
 #author h2 {
-    color: #33383d;
+    color: #40d6d0;
 }
 
 
