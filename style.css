@@ -45,11 +45,7 @@ white: #ffffff
     color: #40d6d0;
 }
 
-/* 
-.nav ul li a{
-    font-size: 30px;
-    color: #40d6d0;
-} */
+
 
 .nav:hover {
     color: #ff914d !important;
