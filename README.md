@@ -18,3 +18,12 @@ Something that you can do to get your data off of the internet is using certain
 ###How did I make this website:
 
 I made this website to bring attention to some of the things I think are important to consider when living in an age of computers.
+
+I used HTML and CSS to make this project
+
+These are some of the sources I used for advice, reference and inspiration:
+
+stack overflow 
+HTML elements reference by W3schools
+Bootstrap
+Old repositories
