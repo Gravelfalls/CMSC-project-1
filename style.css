@@ -36,8 +36,10 @@ white: #ffffff
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    width: 100%;
     z-index: 1000;
     font-size: 30px;
     color: #40d6d0;
