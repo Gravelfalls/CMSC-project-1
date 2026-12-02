@@ -5,7 +5,6 @@
 
 
 
-
 body {
     font-family: Roboto;
     background-color: #e5e7e9;
@@ -28,6 +27,7 @@ header {
     background-color: #33383d;
     padding: 20px 40px;
     border-bottom: 4px solid #40d6d0;
+    border-top: 4px solid #40d6d0;
     color: white;
     text-decoration: none;
     font-weight: bold;
@@ -38,6 +38,9 @@ nav {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 nav h2 {
