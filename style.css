@@ -4,13 +4,13 @@
 
 
 
-
+/* 
 body {
     font-family: Roboto;
     background-color: #e5e7e9;
     color: #33383d;
     line-height: 1.7;
-}
+} */
 
 /* Colors 
 
@@ -23,14 +23,14 @@ white: #ffffff
 
 /* nav bar*/
 
-header {
+/* header {
     background-color: #33383d;
     padding: 20px 40px;
     color: white;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
-}
+} */
 
 .navbar-nav {
     display: flex;
