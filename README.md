@@ -23,7 +23,7 @@ I used HTML and CSS to make this project
 
 These are some of the sources I used for advice, reference and inspiration:
 
-stack overflow 
-HTML elements reference by W3schools
-Bootstrap
+stack overflow, 
+HTML elements reference by W3schools,
+Bootstrap(a collection of pre written HTML, CSS, and JavaScript) 
 Old repositories
