@@ -86,12 +86,12 @@ the period is for if I make more boxes*/
 
 /* author */
 
-author {
+.footer {
     background-color: #33383d;
     border-top: 4px solid #40d6d0;
 }
 
-author h2 {
+.footer h2 {
     color: #40d6d0;
 }
 
