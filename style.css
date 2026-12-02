@@ -32,7 +32,12 @@ white: #ffffff
     transition: color 0.3s ease;
 } */
 
-.nav {
+.navbar {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border: 0;
+    border-radius: 0;
+    margin-bottom: 0;
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -41,7 +46,7 @@ white: #ffffff
     left: 0;
     width: 100%;
     z-index: 1000;
-    font-size: 30px;
+    font-size: 24px;
     color: #40d6d0;
 }
 
