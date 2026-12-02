@@ -32,7 +32,7 @@ white: #ffffff
     transition: color 0.3s ease;
 } */
 
-.navbar-nav {
+.navbarSupportedContent {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -46,12 +46,12 @@ white: #ffffff
 }
 
 
-.navbar-nav li a{
+.navbarSupportedContent ul li a{
     font-size: 30px;
     color: #40d6d0;
 }
 
-.navbar-nav:hover {
+.navbarSupportedContent:hover {
     color: #ff914d !important;
 }
 
@@ -61,20 +61,20 @@ white: #ffffff
 
 /*general */
 
-content {
+.content {
     padding: 70px 25px;
     text-align: center;
 }
 
-content h2 {
-    font-size: 3px;
+.content h2 {
+    font-size: 30px;
     color: #33383d;
     margin-bottom: 25px;
 }
 
 
-content p {
-    font-size: 30px;
+.content p {
+    font-size: 15px;
     color: #33383d;
 }
 
