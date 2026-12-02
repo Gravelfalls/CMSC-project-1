@@ -74,7 +74,7 @@ content h2 {
 
 
 content p {
-    font-size: 18px;
+    font-size: 30px;
     color: #33383d;
 }
 
@@ -94,8 +94,14 @@ author h2 {
     color: #40d6d0;
 }
 
+author p{
+    
+     color: #40d6d0;
+}
 
-
+author h2:hover {
+    color: #ff914d !important;
+}
 /* reactive */
 
 @media screen and (max-width: 850px) {
